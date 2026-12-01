@@ -106,3 +106,97 @@ footer{
     cursor:pointer;
     transition:.3s;
 }
+
+.admin-card{
+    max-width:1100px;
+    text-align:left;
+    padding:32px;
+}
+
+.admin-heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.admin-logo{
+    width:180px;
+}
+
+.client-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+    gap:18px;
+}
+
+.client-card{
+    padding:20px;
+    border:1px solid #e0e8e8;
+    border-radius:12px;
+    background:#f9fbfb;
+}
+
+.client-card h2{
+    color:#008b8b;
+    font-size:19px;
+    margin-bottom:14px;
+}
+
+.client-card p{
+    color:#555;
+    margin:8px 0;
+    line-height:1.45;
+}
+
+.admin-status{
+    display:inline-block;
+    margin-top:8px;
+    padding:7px 10px;
+    border-radius:20px;
+    background:#dff7ea;
+    color:#0f8b4c;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.client-actions{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:12px;
+    margin-top:18px;
+}
+
+.client-actions a{
+    font-size:14px;
+}
+
+.client-action-primary{
+    padding:10px 14px;
+    border-radius:8px;
+    background:#008b8b;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.client-action-secondary{
+    color:#006d6d;
+    font-weight:bold;
+}
+
+.admin-note{
+    margin-top:24px;
+    color:#777;
+    font-size:13px;
+    text-align:center;
+}
+
+@media (max-width:640px){
+    .admin-card{
+        padding:22px;
+    }
+
+    .client-grid{
+        grid-template-columns:1fr;
+    }
+}
